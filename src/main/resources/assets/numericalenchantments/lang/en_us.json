@@ -1,0 +1,6 @@
+{
+  "numericalenchantments.config.numerical-enchants": "Numerical Enchantments",
+  "numericalenchantments.config.numerical-enchants.description": "Use readable numbers instead of Roman numerals on enchants.",
+  "numericalenchantments.config.better-roman-numerals": "Translate Unknown Roman Numerals",
+  "numericalenchantments.config.better-roman-numerals.description": "Generate Roman numeral from enchantment and potion levels instead of using language file."
+}

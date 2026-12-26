@@ -1,0 +1,6 @@
+{
+  "numericalenchantments.config.numerical-enchants": "エンチャントを数字で表示",
+  "numericalenchantments.config.numerical-enchants.description": "エンチャントのレベルをローマ数字ではなく読みやすい数字で表示します。",
+  "numericalenchantments.config.better-roman-numerals": "未知のローマ数字も変換",
+  "numericalenchantments.config.better-roman-numerals.description": "言語ファイルを使わず、エンチャントやポーションのレベルからローマ数字を生成します。"
+}

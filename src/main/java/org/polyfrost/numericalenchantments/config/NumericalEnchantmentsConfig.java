@@ -12,14 +12,14 @@ public class NumericalEnchantmentsConfig extends Config {
     }
 
     @Switch(
-        title = "Numerical Enchantments",
-        description = "Use readable numbers instead of Roman numerals on enchants."
+        title = "numericalenchantments.config.numerical-enchants",
+        description = "numericalenchantments.config.numerical-enchants.description"
     )
     public boolean numericalEnchants;
 
     @Switch(
-        title = "Translate Unknown Roman Numerals",
-        description = "Generate Roman numeral from enchantment and potion levels instead of using language file."
+        title = "numericalenchantments.config.better-roman-numerals",
+        description = "numericalenchantments.config.better-roman-numerals.description"
     )
     public boolean betterRomanNumerals = true;
 }
